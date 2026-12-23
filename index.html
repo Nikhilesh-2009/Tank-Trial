@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tank Trail — Driving Basics</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="hud-top">
+      <div class="brand">
+        <span class="badge">TRAINING ARENA</span>
+        <h1>Tank Driving Basics</h1>
+      </div>
+      <div class="telemetry">
+        <div class="stat">
+          <span class="label">SPEED</span>
+          <span class="value" id="speed-value">0</span>
+        </div>
+        <div class="stat">
+          <span class="label">HEADING</span>
+          <span class="value" id="heading-value">0°</span>
+        </div>
+        <button id="reset-btn" class="reset-btn" title="Reset Tank (R)">Reset (R)</button>
+      </div>
+    </header>
+
+    <main class="arena-wrap">
+      <canvas id="arena-canvas" width="1200" height="720"></canvas>
+
+      <aside class="hud-panel">
+        <section class="panel-section">
+          <h2>Controls</h2>
+          <ul class="controls-list">
+            <li><kbd>W</kbd> / <kbd>↑</kbd> <span>Drive Forward</span></li>
+            <li><kbd>S</kbd> / <kbd>↓</kbd> <span>Reverse</span></li>
+            <li><kbd>A</kbd> / <kbd>←</kbd> <span>Turn Left</span></li>
+            <li><kbd>D</kbd> / <kbd>→</kbd> <span>Turn Right</span></li>
+            <li><kbd>R</kbd> <span>Reset Position</span></li>
+          </ul>
+        </section>
+
+        <section class="panel-section">
+          <h2>Training Checklist</h2>
+          <ul class="checklist">
+            <li id="task-forward" class="task">
+              <span class="check"></span>
+              <span>Move Forward</span>
+            </li>
+            <li id="task-reverse" class="task">
+              <span class="check"></span>
+              <span>Reverse</span>
+            </li>
+            <li id="task-turn" class="task">
+              <span class="check"></span>
+              <span>Turn Left &amp; Right</span>
+            </li>
+          </ul>
+          <p id="training-status" class="training-status">
+            Use the controls to test your tank's movement.
+          </p>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
